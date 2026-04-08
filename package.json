@@ -1,0 +1,39 @@
+{
+  "name": "@kwic-axdev/claude-code-helper",
+  "version": "1.0.0",
+  "description": "KWIC-AXDEV 팀 Claude Code 사내 프록시 환경 자동 설정 도구 (설정 / 원복 / 상태 확인)",
+  "bin": {
+    "claude-code-helper": "./bin/cli.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude-code",
+    "setup",
+    "litellm",
+    "proxy",
+    "ai-coding"
+  ],
+  "author": "KWIC-AXDEV Infra Team",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kwic-axdev/claude-code-helper.git"
+  }
+}
