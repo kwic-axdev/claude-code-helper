@@ -70,8 +70,8 @@ claude-code-helper setup -k sk-발급받은키
 | `ANTHROPIC_BASE_URL` | `http://192.168.55.10:4000/` |
 | `ANTHROPIC_API_KEY` | 입력한 API 키 |
 | `ANTHROPIC_AUTH_TOKEN` | 입력한 API 키 |
-| `CLAUDE_CODE_MAX_OUTPUT_TOKENS` | `16384` |
-| `CLAUDE_CODE_MAX_CONTEXT_TOKENS` | `128000` |
+| `CLAUDE_CODE_MAX_OUTPUT_TOKENS` | `32768` |
+| `CLAUDE_CODE_MAX_CONTEXT_TOKENS` | `200000` |
 
 **OS별 설정 위치:**
 
@@ -134,8 +134,8 @@ claude-code-helper status
   ✓ ANTHROPIC_BASE_URL                  = http://192.168.55.10:4000/
   ✓ ANTHROPIC_API_KEY                   = sk-abc...x7z9
   ✓ ANTHROPIC_AUTH_TOKEN                = sk-abc...x7z9
-  ✓ CLAUDE_CODE_MAX_OUTPUT_TOKENS       = 16384
-  ✓ CLAUDE_CODE_MAX_CONTEXT_TOKENS      = 128000
+  ✓ CLAUDE_CODE_MAX_OUTPUT_TOKENS       = 32768
+  ✓ CLAUDE_CODE_MAX_CONTEXT_TOKENS      = 200000
 ```
 
 ---
@@ -166,8 +166,8 @@ CMD를 주로 사용한다면, `setup` 실행 후 출력되는 `setx` 명령을 
 setx ANTHROPIC_BASE_URL "http://192.168.55.10:4000/"
 setx ANTHROPIC_API_KEY "sk-발급받은키"
 setx ANTHROPIC_AUTH_TOKEN "sk-발급받은키"
-setx CLAUDE_CODE_MAX_OUTPUT_TOKENS "16384"
-setx CLAUDE_CODE_MAX_CONTEXT_TOKENS "128000"
+setx CLAUDE_CODE_MAX_OUTPUT_TOKENS "32768"
+setx CLAUDE_CODE_MAX_CONTEXT_TOKENS "200000"
 ```
 
 ### 시스템 환경변수 (GUI)

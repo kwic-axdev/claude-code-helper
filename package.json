@@ -1,6 +1,6 @@
 {
   "name": "@kwic-axdev/claude-code-helper",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "KWIC-AXDEV 팀 Claude Code 사내 프록시 환경 자동 설정 도구 (설정 / 원복 / 상태 확인)",
   "bin": {
     "claude-code-helper": "./bin/cli.js"
